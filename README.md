@@ -1,5 +1,7 @@
 # Mesquite Flats Solar, a construction tracker
 
+**Live demo:** https://solar-site-tracker.vercel.app
+
 A working model of how I would track a utility-scale solar build. It follows schedule and cost by trade and by block, shows a 3D model of the site that fills in as you move through the construction weeks, keeps a risk register and an RFI log, and writes the weekly progress report from the data.
 
 I made it after reading a job description for a construction technical project engineer on renewable projects. A big part of that job is building the tools that track execution (SQL, dashboards, reporting), and I wanted to show how I would approach that part instead of only describing it.
